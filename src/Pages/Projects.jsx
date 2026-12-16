@@ -21,6 +21,7 @@ import nasscrop from "../assets/NassCrop.png";
 import coffeeshop from "../assets/Coffeeshop.png";
 import azure from "../assets/azurefashion.png";
 import property from "../assets/pj_property.png";
+import Exclusive from "../assets/exclusive.png";
 
 import { Swiper, SwiperSlide } from "swiper/react";
 
@@ -30,6 +31,14 @@ import "swiper/css";
 const projects = [
   {
     id: "01",
+    title: "Exclusive Ecommerce Website",
+    subtitle:
+      "Designed and developed a modern, fully responsive e-commerce website with an elegant UI, interactive components, and a user-friendly shopping experience.",
+    image: Exclusive,
+    href: "https://final-project-delta-six-69.vercel.app/",
+  },
+  {
+    id: "02",
     title: "Azure Fashion Store Website",
     subtitle:
       "A modern digital experience crafted with precision, elegance, and creativity, Discover a seamless blend of bold design, refined aesthetics, and next-level performance, responsive interface.",
@@ -37,7 +46,7 @@ const projects = [
     href: "https://azure-jet.vercel.app/",
   },
   {
-    id: "02",
+    id: "03",
     title: "Property Business Website",
     subtitle:
       "Elegant property website UI for the UK market with a clean Buy/Rent property search flow, rich visuals and an elegant, fully responsive design.",
@@ -45,7 +54,7 @@ const projects = [
     href: "https://propertybusiness-chi.vercel.app/",
   },
   {
-    id: "03",
+    id: "04",
     title: "Portfolio Website",
     subtitle:
       "A modern personal portfolio built to highlight services, projects, resume details, and professional branding through a clean, responsive interface.",
@@ -53,7 +62,7 @@ const projects = [
     href: "https://gerold-project-sigma.vercel.app/",
   },
   {
-    id: "04",
+    id: "05",
     title: "DoctorCare",
     subtitle:
       "A modern website with a polished visual style and responsive layout.",
@@ -61,7 +70,7 @@ const projects = [
     href: "https://doctor-care-ashy.vercel.app/",
   },
   {
-    id: "05",
+    id: "06",
     title: "NASSCROP",
     subtitle:
       "A polished web project showcasing clear structure, modern visuals, and a professional presentation for the brand.",
@@ -69,7 +78,7 @@ const projects = [
     href: "https://nasscrop.vercel.app/",
   },
   {
-    id: "06",
+    id: "07",
     title: "Coffee Website",
     subtitle:
       "A warm and inviting landing page with a clean layout, strong visual hierarchy, and engaging product presentation.",

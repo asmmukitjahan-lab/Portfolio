@@ -1,9 +1,9 @@
-import Container from "./Container";
+
 import laptop from "../assets/Laptop.png";
 
 /**
  * FooterCTA — "Let's work together" contact banner.
- * Native design size: 941 × 274 (scales to fill its container's width).
+ * Native design size: 941 × 274 (scales to fill its       <div className="container mx-auto px-4">'s width).
  *
  * Requirements:
  *  - Tailwind CSS
@@ -109,7 +109,7 @@ const ALL_EDGES_MASK =
 const Footer = ({ fadeEdges = false }) => {
   return (
     <footer className="py-12 sm:py-16 lg:py-25 bg-black text-white">
-      <Container>
+      <div className="container mx-auto px-4 mx-autopx-4">
         <div className="footer-surface relative flex flex-col items-stretch lg:h-[300px] lg:flex-row">
           {/* ───────── Left: heading, copy, availability ───────── */}
           <div className="relative z-10 shrink-0 w-full px-5 pb-8 pt-8 sm:px-8 lg:w-[300px] lg:pb-0 lg:pt-9">
@@ -209,7 +209,7 @@ const Footer = ({ fadeEdges = false }) => {
             />
           </div>
         </div>
-      </Container>
+      </div>
     </footer>
   );
 };
